@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "KindBite",
+    "slug": "kindbite",
+    "scheme": "kindbite",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": { "package": "org.teamnmdd.kindbite" },
+    "ios": { "bundleIdentifier": "org.teamnmdd.kindbite" },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow KindBite to scan order handover codes.",
+          "recordAudioAndroid": false
+        }
+      ]
+    ]
+  }
+}

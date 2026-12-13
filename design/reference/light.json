@@ -1,0 +1,220 @@
+{
+  "theme": "light",
+  "buttons": [
+    {
+      "name": "Recipient meal / Claim Food",
+      "variant": "vibrant",
+      "fill": "#16A34A",
+      "text": "#FFFFFF",
+      "border": null,
+      "borderWidth": 0,
+      "height": 52,
+      "radius": 12,
+      "touchWidth": 200,
+      "touchHeight": 52,
+      "label": {
+        "family": "Playpen Sans",
+        "size": 16,
+        "weight": 600
+      }
+    },
+    {
+      "name": "Recipient meal / Volunteer Delivery",
+      "variant": "outlined",
+      "fill": "#FFFFFF",
+      "text": "#173D30",
+      "border": "#E1EBE5",
+      "borderWidth": 1,
+      "height": 52,
+      "radius": 12,
+      "touchWidth": 200,
+      "touchHeight": 52,
+      "label": {
+        "family": "Playpen Sans",
+        "size": 16,
+        "weight": 600
+      }
+    },
+    {
+      "name": "Recipient meal / Pickup",
+      "variant": "mintToggle",
+      "fill": "#ECFDF5",
+      "text": "#156730",
+      "border": "#16A34A",
+      "borderWidth": 1.5,
+      "height": 52,
+      "radius": 12,
+      "touchWidth": 200,
+      "touchHeight": 52,
+      "label": {
+        "family": "Playpen Sans",
+        "size": 16,
+        "weight": 600
+      }
+    },
+    {
+      "name": "Recipient request / Cancel Request",
+      "variant": "ghost",
+      "fill": null,
+      "text": "#6B7280",
+      "border": null,
+      "borderWidth": 0,
+      "height": 36,
+      "touchWidth": 200,
+      "touchHeight": 44,
+      "label": {
+        "family": "Playpen Sans",
+        "size": 16,
+        "weight": 600
+      }
+    },
+    {
+      "name": "Pet room / Shop",
+      "variant": "forest",
+      "fill": "#156730",
+      "text": "#EFEBDF",
+      "border": null,
+      "borderWidth": 0,
+      "height": 52,
+      "radius": 12,
+      "touchWidth": 200,
+      "touchHeight": 52,
+      "label": {
+        "family": "Playpen Sans",
+        "size": 16,
+        "weight": 600
+      }
+    },
+    {
+      "name": "Pet room / coin wallet",
+      "variant": "wallet",
+      "fill": "#788B30",
+      "text": "#EFEBDF",
+      "border": null,
+      "borderWidth": 0,
+      "height": 48,
+      "radius": 24,
+      "touchWidth": 90,
+      "touchHeight": 48,
+      "label": {
+        "family": "Playpen Sans",
+        "size": 16,
+        "weight": 600
+      }
+    },
+    {
+      "name": "Pet room / Feed tile",
+      "variant": "petTile",
+      "fill": "#E2E8D7",
+      "text": "#156730",
+      "border": null,
+      "borderWidth": 0,
+      "height": 66,
+      "radius": 16,
+      "touchWidth": 90,
+      "touchHeight": 66,
+      "label": {
+        "family": "Playpen Sans",
+        "size": 16,
+        "weight": 600
+      }
+    },
+    {
+      "name": "Navigation drawer / Logout",
+      "variant": "dangerRow",
+      "fill": "#FEF2F2",
+      "text": "#DC2626",
+      "border": "#FECACA",
+      "borderWidth": 1,
+      "height": 56,
+      "radius": 14,
+      "touchWidth": 200,
+      "touchHeight": 56,
+      "label": {
+        "family": "Playpen Sans",
+        "size": 16,
+        "weight": 600
+      }
+    },
+    {
+      "name": "Logout confirmation / Cancel",
+      "variant": "softNeutral",
+      "fill": "#F9FAF8",
+      "text": "#173D30",
+      "border": "#D9EBDE",
+      "borderWidth": 1.5,
+      "height": 48,
+      "radius": 12,
+      "touchWidth": 200,
+      "touchHeight": 48,
+      "label": {
+        "family": "Playpen Sans",
+        "size": 16,
+        "weight": 600
+      }
+    }
+  ],
+  "text": [
+    {
+      "name": "Pet room / level-up title",
+      "role": "display",
+      "family": "Playpen Sans",
+      "size": 32,
+      "weight": 700
+    },
+    {
+      "name": "Order completion / Your meal has arrived!",
+      "role": "pageHeading",
+      "family": "Playpen Sans",
+      "size": 28,
+      "weight": 700
+    },
+    {
+      "name": "Profile / Badges & rewards",
+      "role": "sectionHeading",
+      "family": "Playpen Sans",
+      "size": 22,
+      "weight": 600
+    },
+    {
+      "name": "Recipient meal / Food details",
+      "role": "subheading",
+      "family": "Playpen Sans",
+      "size": 18,
+      "weight": 600
+    },
+    {
+      "name": "Navigation drawer / Settings",
+      "role": "body",
+      "family": "Playpen Sans",
+      "size": 16,
+      "weight": 400
+    },
+    {
+      "name": "Recipient meal / subtitle",
+      "role": "secondaryBody",
+      "family": "Playpen Sans",
+      "size": 14,
+      "weight": 400
+    },
+    {
+      "name": "Profile / helper caption",
+      "role": "caption",
+      "family": "Playpen Sans",
+      "size": 12,
+      "weight": 400
+    },
+    {
+      "name": "App shell / Home tab",
+      "role": "navigation",
+      "family": "Playpen Sans",
+      "size": 12,
+      "weight": 500
+    },
+    {
+      "name": "App shell / status bar",
+      "role": "system",
+      "family": "Inter"
+    }
+  ]
+}
